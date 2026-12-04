@@ -27,26 +27,19 @@ void digit_count() {
     (void)digits;
 }
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 extern "C" int calm_thicket();
-extern "C" void eager_delta();
-extern "C" void serene_ember();
-extern "C" void radiant_willow();
-extern "C" void swift_prism();
+extern "C" void lucid_signal();
+extern "C" void golden_lantern();
+extern "C" void brisk_quartz();
+extern "C" void prime_harbor();
 
 int main() {
     xor_checksum();
     vector_max();
     digit_count();
-    half_value();
-    eager_delta();
-    serene_ember();
-    radiant_willow();
-    swift_prism();
+    lucid_signal();
+    golden_lantern();
+    brisk_quartz();
+    prime_harbor();
     return calm_thicket();
 }
